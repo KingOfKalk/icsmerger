@@ -2,6 +2,23 @@
 
 This is a list of notable changes to the project.
 
+## [2.0.1](https://github.com/KingOfKalk/icsmerger/compare/v2.0.0...v2.0.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** Bump python from 3.14.10-alpine3.24 to 3.15.2-alpine3.24 ([#236](https://github.com/KingOfKalk/icsmerger/issues/236)) ([da8de35](https://github.com/KingOfKalk/icsmerger/commit/da8de359fd1b5c67c09ac5545072f5bcddbb8adb))
+* **deps:** Bump requests from 2.33.0 to 2.34.2 ([#239](https://github.com/KingOfKalk/icsmerger/issues/239)) ([4a831e7](https://github.com/KingOfKalk/icsmerger/commit/4a831e760feaf701f815dbcb84608fde2112cc41))
+
+
+### Chores
+
+* **deps-dev:** Bump pytest from 9.0.3 to 9.2.0 ([#238](https://github.com/KingOfKalk/icsmerger/issues/238)) ([8f40b31](https://github.com/KingOfKalk/icsmerger/commit/8f40b31d1603af3519b99601496af0bc04115486))
+* **deps:** Bump github/codeql-action/analyze from 4.39.5 to 4.39.7 ([#246](https://github.com/KingOfKalk/icsmerger/issues/246)) ([3c9bc32](https://github.com/KingOfKalk/icsmerger/commit/3c9bc32a442099e3afd463335aa320c8c647f49f))
+* **deps:** Bump github/codeql-action/init from 4.39.5 to 4.39.7 ([#244](https://github.com/KingOfKalk/icsmerger/issues/244)) ([cc8070e](https://github.com/KingOfKalk/icsmerger/commit/cc8070ec0a4c8a263af0e7c65e697eaf9e7c1daf))
+* **deps:** Bump googleapis/release-please-action from 5.0.0 to 5.0.1 ([#242](https://github.com/KingOfKalk/icsmerger/issues/242)) ([1f96ace](https://github.com/KingOfKalk/icsmerger/commit/1f96ace32a62b1d4c61df91d627e0fb635c1d2ef))
+* **deps:** Bump googleapis/release-please-action from 5.0.1 to 5.0.3 ([#245](https://github.com/KingOfKalk/icsmerger/issues/245)) ([a943343](https://github.com/KingOfKalk/icsmerger/commit/a9433435b78b1b8f77d68bd8e26470e1c23a44ca))
+
 ## [2.0.0](https://github.com/KingOfKalk/icsmerger/compare/v1.2.2...v2.0.0) (2026-11-27)
 
 
